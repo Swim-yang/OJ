@@ -12,4 +12,8 @@ COPY src ./src
 RUN mvn package -DskipTests
 
 # Run the web service on container startup.
+<<<<<<< HEAD
 CMD ["java","-jar","/app/target/com.oj-backend-0.0.1-SNAPSHOT.jar","--spring.profiles.active=prod"]
+=======
+CMD ["java","-jar","/app/target/springboot-init-0.0.1-SNAPSHOT.jar","--spring.profiles.active=prod"]
+>>>>>>> 43c22eb849ba9c9def13cbdaed8c2a9d8281ac30

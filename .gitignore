@@ -7,6 +7,7 @@
 .mvn/
 *.class
 *.log
+<<<<<<< HEAD
 hs_err_pid*
 replay_pid*
 
@@ -18,6 +19,8 @@ replay_pid*
 *.zip
 *.tar.gz
 *.rar
+=======
+>>>>>>> 43c22eb849ba9c9def13cbdaed8c2a9d8281ac30
 
 # Node.js
 /node_modules/
@@ -31,6 +34,7 @@ lerna-debug.log*
 
 # OS
 .DS_Store
+<<<<<<< HEAD
 Thumbs.db
 
 # BlueJ files
@@ -38,3 +42,6 @@ Thumbs.db
 
 # Mobile Tools for Java (J2ME)
 .mtj.tmp/
+=======
+Thumbs.db
+>>>>>>> 43c22eb849ba9c9def13cbdaed8c2a9d8281ac30

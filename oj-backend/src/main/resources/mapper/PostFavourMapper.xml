@@ -4,9 +4,15 @@
 <!DOCTYPE mapper
         PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
         "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<<<<<<< HEAD
 <mapper namespace="com.oj.mapper.PostFavourMapper">
 
     <resultMap id="BaseResultMap" type="com.oj.model.entity.PostFavour">
+=======
+<mapper namespace="com.yupi.springbootinit.mapper.PostFavourMapper">
+
+    <resultMap id="BaseResultMap" type="com.yupi.springbootinit.model.entity.PostFavour">
+>>>>>>> 43c22eb849ba9c9def13cbdaed8c2a9d8281ac30
         <id property="id" column="id" jdbcType="BIGINT"/>
         <result property="postId" column="postId" jdbcType="BIGINT"/>
         <result property="userId" column="userId" jdbcType="BIGINT"/>
@@ -20,7 +26,11 @@
     </sql>
 
     <select id="listFavourPostByPage"
+<<<<<<< HEAD
             resultType="com.oj.model.entity.Post">
+=======
+            resultType="com.yupi.springbootinit.model.entity.Post">
+>>>>>>> 43c22eb849ba9c9def13cbdaed8c2a9d8281ac30
         select p.*
         from post p
                  join (select postId from post_favour where userId = #{favourUserId}) pf
