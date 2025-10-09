@@ -24,7 +24,7 @@
     </a-col>
     <a-col flex="100px">
       <div>
-        {{ store.state.user?.loginUser?.username ?? "未登录" }}
+        {{ store.state.user?.loginUser?.userName ?? "未登录" }}
       </div>
     </a-col>
   </a-row>
@@ -60,21 +60,16 @@ const visibleRouters = computed(() => {
 });
 
 console.log(store.state.user.loginUser);
-setTimeout(() => {
-  store.dispatch("user/getLoginUser", {
-    username: "张三",
-    userRole: ACCESS_ENUM.ADMIN,
-  });
-}, 3000);
+// setTimeout(() => {
+//   store.dispatch("user/getLoginUser", {
+//     username: "张三",
+//     userRole: ACCESS_ENUM.ADMIN,
+//   });
+// }, 3000);
 const doMenuClick = (key: string) => {
-  router.push(
-    {
-      path: key,
-    },
-    {
-      replace: true,
-    }
-  );
+  router.push({
+    path: key,
+  });
 };
 
 // 默认选中第一个菜单项 主页
