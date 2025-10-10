@@ -22,7 +22,7 @@
     <select id="listFavourPostByPage"
             resultType="com.oj.model.entity.Post">
 =======
-            resultType="com.yupi.springbootinit.model.entity.Post">
+            resultType="com.oj.model.entity.Post">
 >>>>>>> 43c22eb849ba9c9def13cbdaed8c2a9d8281ac30
         select p.*
         from post p
