@@ -11,7 +11,9 @@
         <router-view />
       </a-layout-content>
       <a-layout-footer class="footer">
-        <a href="https://github.com/Swim-yang" target="_blank">程序员杨盛旺</a>
+        <a href="https://github.com/Swim-yang" target="_blank"
+          >程序员杨盛旺github</a
+        >
       </a-layout-footer>
     </a-layout>
   </div>

@@ -1,6 +1,12 @@
 <template>
   <div id="app">
-    <BasicLayout />
+    <template v-if="route.path.startsWith('/user')">
+      <router-view />
+    </template>
+    <!--  区分布局页面 全局引入  -->
+    <template v-else>
+      <BasicLayout />
+    </template>
   </div>
 </template>
 
@@ -10,13 +16,10 @@
 </style>
 <script setup lang="ts">
 import BasicLayout from "@/layouts/BasicLayout.vue";
-import { useRouter } from "vue-router";
-import { useStore } from "vuex";
-import ACCESS_ENUM from "@/access/accessEnum";
 import { onMounted } from "vue";
+import { useRoute } from "vue-router";
 
-const store = useStore();
-const router = useRouter();
+const route = useRoute(); // 2. 调用函数获取当前路由对象
 
 /**
  * 全局初始化函数，有全局单次调用的代码，都可以写在这里
@@ -26,18 +29,5 @@ const doInt = () => {
 };
 onMounted(() => {
   doInt();
-});
-
-router.beforeEach((to, from, next) => {
-  if (to.meta?.access === ACCESS_ENUM.ADMIN) {
-    if (store.state.user.loginUser?.userRole !== ACCESS_ENUM.ADMIN) {
-      next("/noAuth");
-      return;
-    } else {
-      next();
-    }
-  } else {
-    next();
-  }
 });
 </script>
