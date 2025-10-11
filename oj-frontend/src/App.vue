@@ -18,6 +18,7 @@
 import BasicLayout from "@/layouts/BasicLayout.vue";
 import { onMounted } from "vue";
 import { useRoute } from "vue-router";
+import "bytemd/dist/index.css";
 
 const route = useRoute(); // 2. 调用函数获取当前路由对象
 

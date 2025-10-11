@@ -3,10 +3,10 @@
 /* tslint:disable */
 /* eslint-disable */
 
-import type { Page_Post_ } from "./Page_Post_";
+import type { Page_Post_ } from './Page_Post_';
 
 export type BaseResponse_Page_Post_ = {
-  code?: number;
-  data?: Page_Post_;
-  message?: string;
+    code?: number;
+    data?: Page_Post_;
+    message?: string;
 };
